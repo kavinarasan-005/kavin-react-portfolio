@@ -1,0 +1,41 @@
+[
+  {
+    "title": "CredPe - Behavioral Nudges for Credit Card Bill Payments",
+    "description": "Co-designed a UPI app feature to nudge timely credit card payments, avoiding notification fatigue; improved task completion in mock tests by 30%. Interviewed 15+ users and mapped 10+ behavioral UX pain points. Applied Fogg's Behavior Model and benchmarked 3+ fintech apps. Prototyped 5 nudges including flash prompts, gamified streaks, and smart reminders. Built interactive prototype using Uizard and Lovable AI.",
+    "tags": ["Product", "UX"],
+    "context": "Product Portfolio Sprint — ProductSpace",
+    "date": "May 2026",
+    "achievements": [
+      "Improved task completion in mock tests by 30%",
+      "Interviewed 15+ users and mapped 10+ behavioral UX pain points",
+      "Applied Fogg's Behavior Model and benchmarked 3+ fintech apps",
+      "Prototyped 5 nudges including flash prompts, gamified streaks, and smart reminders"
+    ]
+  },
+  {
+    "title": "WellNest - Mental Wellness App for Professionals",
+    "description": "Built a lightweight mental wellness app with daily check-ins, adaptive nudges, and micro-support; tested with 12 mock users. Led discovery phase with 10+ interviews and emotional engagement mapping. Crafted 4+ feature flows and prototypes in Figma; validated with mentors via stakeholder sessions. Selected among Top 10 out of 200+ submissions in ProductSpace Sprint.",
+    "tags": ["UX", "Product"],
+    "context": "Product Design Sprint — ProductSpace",
+    "date": "June 2026",
+    "achievements": [
+      "Selected among Top 10 out of 200+ submissions in ProductSpace Sprint",
+      "Led discovery phase with 10+ interviews and emotional engagement mapping",
+      "Crafted 4+ feature flows and prototypes in Figma",
+      "Tested with 12 mock users"
+    ]
+  },
+  {
+    "title": "FlowKart - Food Delivery App",
+    "description": "Identified gaps in the restaurant discovery and order tracking journey through user flow analysis of over 20 screens. Created 10+ wireframes and 5 interactive UI mockups in Figma to improve usability for end users and restaurant partners. Documented feature requirements in a Notion-based PRD to support smooth handoff to the Android developer. Collaborated with a 3-member development team to turn Figma prototypes into functional app screens.",
+    "tags": ["Product", "UX"],
+    "context": "Product Management, Figma, Notion",
+    "date": "Jan 2026",
+    "achievements": [
+      "Analyzed user flow of over 20 screens",
+      "Created 10+ wireframes and 5 interactive UI mockups in Figma",
+      "Documented feature requirements in Notion-based PRD",
+      "Collaborated with 3-member development team"
+    ]
+  }
+]
